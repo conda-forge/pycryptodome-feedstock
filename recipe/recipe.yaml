@@ -12,7 +12,7 @@ source:
   sha256: 5b3f2e89b0c2850ece98c8df35aac1b7b5fece17a48bf09b2cab04c64662c562
 
 build:
-  number: 0
+  number: 1
   skip: match(python, "<3.9")
   script: python -m pip install . --no-deps --no-build-isolation -vv
 
